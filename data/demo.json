@@ -1,0 +1,29 @@
+{
+  "settings": {
+    "name": "N & A Nagelstudio",
+    "tagline": "Nagelstudio im Merse-Center Merseburg",
+    "address": "Querfurter Str. 16, 06217 Merseburg (im Merse-Center)",
+    "phone": "03461 375200",
+    "notice": "Bitte kommen Sie 5 Minuten vor Ihrem Termin. Kann ein Termin nicht wahrgenommen werden, rufen Sie uns bitte kurz an.",
+    "openingHours": [
+      ["Montag", "09:00–19:00"], ["Dienstag", "09:00–19:00"], ["Mittwoch", "09:00–19:00"],
+      ["Donnerstag", "09:00–19:00"], ["Freitag", "09:00–19:00"], ["Samstag", "09:00–16:00"], ["Sonntag", "geschlossen"]
+    ]
+  },
+  "services": [
+    {"category": "Neumodellage", "name": "Gel Neumodellage (natur oder farbig)", "price": "35 €", "duration": 75, "description": "Verlängerung mit Schablone oder Tips"},
+    {"category": "Neumodellage", "name": "Acryl Neumodellage", "price": "38 €", "duration": 75, "description": ""},
+    {"category": "Neumodellage", "name": "French oder Babyboomer", "price": "+ 5 €", "duration": 15, "description": "Aufpreis zur Modellage"},
+    {"category": "Auffüllen", "name": "Gel Auffüllen", "price": "28 €", "duration": 60, "description": "Nach 3–4 Wochen empfohlen"},
+    {"category": "Auffüllen", "name": "Acryl Auffüllen", "price": "30 €", "duration": 60, "description": ""},
+    {"category": "Shellac", "name": "Shellac Hände", "price": "25 €", "duration": 45, "description": "Inklusive kleiner Maniküre"},
+    {"category": "Shellac", "name": "Shellac Füße", "price": "25 €", "duration": 45, "description": ""},
+    {"category": "Maniküre", "name": "Maniküre", "price": "15 €", "duration": 30, "description": "Nagelhaut, Form, Pflege"},
+    {"category": "Maniküre", "name": "Maniküre mit Lack", "price": "20 €", "duration": 40, "description": ""},
+    {"category": "Pediküre", "name": "Pediküre", "price": "25 €", "duration": 45, "description": "Fußbad, Hornhaut, Nagelpflege"},
+    {"category": "Pediküre", "name": "Pediküre mit Shellac", "price": "35 €", "duration": 60, "description": ""},
+    {"category": "Extras", "name": "Nail Art", "price": "ab 2 € / Nagel", "duration": 10, "description": "Steinchen, Glitzer, Motive"},
+    {"category": "Extras", "name": "Ablösen Gel / Acryl", "price": "10 €", "duration": 20, "description": ""}
+  ],
+  "days": []
+}

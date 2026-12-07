@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>N &amp; A Nagelstudio Merseburg – Preise &amp; Termin online buchen</title>
+  <meta name="claude:search" content="Website eines Nagelstudios mit Preisliste und Online-Terminbuchung. Besucher sehen Preise für Gel, Acryl, Shellac, Maniküre und Pediküre und buchen einen Termin in vier Schritten mit freien Plätzen pro Stunde. Helle Seite mit großen Nagellack-Farbmustern.">
+  <meta name="description" content="N & A Nagelstudio im Merse-Center Merseburg: Preisliste für Gel, Acryl, Shellac, Maniküre und Pediküre. Termin online buchen.">
+  <meta name="theme-color" content="#A3123A">
+  <link rel="preload" href="assets/fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 48'%3E%3Cpath d='M2 22C2 10 8 2 16 2s14 8 14 20v20a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4Z' fill='%23A3123A'/%3E%3C/svg%3E">
+</head>
+<body>
+  <a class="skip" href="#termin" data-i18n="skip">Direkt zur Terminbuchung</a>
+
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="N &amp; A Nagelstudio, zum Seitenanfang">
+      <span class="brand-tip" aria-hidden="true"></span>
+      <span>N &amp; A Nagelstudio</span>
+    </a>
+    <nav class="topnav" aria-label="Hauptnavigation">
+      <a href="#preise" data-i18n="navPrices">Preise</a>
+      <a href="#kontakt" data-i18n="navContact">Anfahrt &amp; Zeiten</a>
+      <div class="lang" role="group" aria-label="Sprache">
+        <button type="button" data-lang="de" aria-pressed="true">DE</button>
+        <button type="button" data-lang="vi" aria-pressed="false">VI</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <a class="btn btn-small" href="#termin" data-i18n="navBook">Termin buchen</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-text">
+        <p class="hero-place" data-i18n="heroPlace">Im Merse-Center, Merseburg</p>
+        <h1 data-i18n="heroTitle">Gepflegte Nägel ohne Wartezeit.</h1>
+        <p class="hero-lead" data-i18n="heroLead">Alle Preise auf einen Blick. Ihren Termin buchen Sie hier in einer Minute, und Sie sehen sofort, wie viele Plätze noch frei sind.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#termin" data-i18n="heroCta">Termin buchen</a>
+          <a class="btn btn-ghost" href="#preise" data-i18n="heroPrices">Preise ansehen</a>
+        </div>
+        <p class="open-now" id="openNow" aria-live="polite"></p>
+      </div>
+      <ul class="swatches" id="swatches" aria-label="Leistungen"></ul>
+    </section>
+
+    <section class="prices" id="preise" aria-labelledby="pricesTitle">
+      <div class="section-head">
+        <h2 id="pricesTitle" data-i18n="pricesTitle">Preise</h2>
+        <p data-i18n="pricesNote">Alle Preise in Euro inklusive MwSt. Die Dauer ist ein Richtwert.</p>
+      </div>
+      <div class="price-groups" id="priceList">
+        <p class="loading" data-i18n="loading">Preise werden geladen …</p>
+      </div>
+    </section>
+
+    <section class="booking" id="termin" aria-labelledby="bookTitle">
+      <div class="section-head">
+        <h2 id="bookTitle" data-i18n="bookTitle">Termin buchen</h2>
+        <p data-i18n="bookNote">Vier kurze Schritte. Sie bekommen Ihren Termin sofort bestätigt.</p>
+      </div>
+
+      <form id="bookingForm" class="booking-form" novalidate>
+        <fieldset class="step" id="step1">
+          <legend><span class="step-no">1</span><span data-i18n="step1">Was möchten Sie machen lassen?</span></legend>
+          <div class="service-picker" id="servicePicker"></div>
+        </fieldset>
+
+        <fieldset class="step" id="step2">
+          <legend><span class="step-no">2</span><span data-i18n="step2">An welchem Tag?</span></legend>
+          <div class="days" id="dayPicker" role="radiogroup"></div>
+        </fieldset>
+
+        <fieldset class="step" id="step3">
+          <legend><span class="step-no">3</span><span data-i18n="step3">Um wie viel Uhr?</span></legend>
+          <p class="hint" id="timeHint" data-i18n="pickDayFirst">Wählen Sie zuerst einen Tag.</p>
+          <div class="times" id="timePicker" role="radiogroup"></div>
+        </fieldset>
+
+        <fieldset class="step" id="step4">
+          <legend><span class="step-no">4</span><span data-i18n="step4">Ihre Kontaktdaten</span></legend>
+          <div class="fields">
+            <label><span data-i18n="fName">Name</span>
+              <input name="name" autocomplete="name" required maxlength="80">
+            </label>
+            <label><span data-i18n="fPhone">Telefon</span>
+              <input name="phone" type="tel" autocomplete="tel" required maxlength="30" inputmode="tel">
+            </label>
+            <label><span data-i18n="fEmail">E-Mail (optional, für die Bestätigung)</span>
+              <input name="email" type="email" autocomplete="email" maxlength="100">
+            </label>
+            <label class="wide"><span data-i18n="fNote">Wünsche (optional)</span>
+              <textarea name="note" rows="2" maxlength="300"></textarea>
+            </label>
+            <label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+          </div>
+          <label class="consent">
+            <input type="checkbox" name="consent" required>
+            <span data-i18n-html="consent">Ich bin einverstanden, dass meine Angaben zur Terminvereinbarung gespeichert werden. Mehr dazu in der <a href="datenschutz.html">Datenschutzerklärung</a>.</span>
+          </label>
+        </fieldset>
+
+        <div class="summary" id="summary" aria-live="polite"></div>
+        <p class="form-error" id="formError" role="alert"></p>
+        <button class="btn btn-big" type="submit" id="submitBtn" data-i18n="submit">Termin verbindlich buchen</button>
+      </form>
+
+      <div class="success" id="success" hidden tabindex="-1">
+        <span class="success-tip" aria-hidden="true"></span>
+        <h3 data-i18n="successTitle">Ihr Termin ist gebucht.</h3>
+        <p id="successText"></p>
+        <p class="hint" id="successNotice"></p>
+        <button type="button" class="btn btn-ghost" id="againBtn" data-i18n="again">Weiteren Termin buchen</button>
+      </div>
+    </section>
+
+    <section class="contact" id="kontakt" aria-labelledby="contactTitle">
+      <div>
+        <h2 id="contactTitle" data-i18n="contactTitle">Anfahrt &amp; Öffnungszeiten</h2>
+        <address id="address"></address>
+        <p><a class="phone" id="phoneLink" href="#"></a></p>
+        <p><a class="btn btn-ghost" target="_blank" rel="noopener" href="https://maps.app.goo.gl/m1S1vJvzuqj9aM358" data-i18n="route">Route in Google Maps öffnen</a></p>
+      </div>
+      <table class="hours" id="hoursTable" aria-label="Öffnungszeiten"></table>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© <span id="year"></span> N &amp; A Nagelstudio Merseburg</span>
+    <nav aria-label="Rechtliches">
+      <a href="impressum.html">Impressum</a>
+      <a href="datenschutz.html">Datenschutz</a>
+    </nav>
+  </footer>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
